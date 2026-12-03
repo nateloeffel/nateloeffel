@@ -6,7 +6,7 @@ that builds internal tools, automations and websites for small businesses.
 **Now**
 - A lead CRM and revenue dashboard in production for a strength gym (Next.js, Prisma, PostgreSQL)
 - Georgia Tech iOS Club: the student-built campus app (SwiftUI) and its FastAPI backend
-- Money, a personal finance app with a REST API and an MCP server for AI agents
+- MoneyIO, a personal finance app with a REST API and an MCP server for AI agents
 
 **Earlier**
 - Email Surge (2023–24): AI-personalized outreach, presented as a research poster at the
